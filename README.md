@@ -18,7 +18,7 @@ Join participant-level files on SEQN within the same cycle. Check uniqueness and
 ## Proposed methods
 Start with adults aged 20 or older. Exclude self-reported diagnosed diabetes and HbA1c at or above 6.5% from the prediabetes-versus-reference comparison. Define the HbA1c range 5.7–6.4% as the outcome and values below 5.7% as the reference. A single measurement is not a clinical diagnosis. Review missing responses, pregnancy eligibility and measurement limitations when finalizing the protocol.
 
-For population estimates use the appropriate NHANES examination weight, strata and PSU. Verify each component's analytic notes. Consider age and sex as potential adjustment variables. Report exclusions and missingness. No analysis results have been produced yet.
+For population estimates use the appropriate NHANES examination weight, strata and PSU. Verify each component's analytic notes. Consider age and sex as potential adjustment variables. Report exclusions and missingness.
 
 ## Repository
 - `data_dictionary.md` describes candidate variables and coding.
