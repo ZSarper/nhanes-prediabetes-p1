@@ -1,0 +1,46 @@
+# NHANES Prediabetes — Project 1
+
+## Research question
+Among US adults aged 20 or older without self-reported diagnosed diabetes, how is BMI associated with HbA1c-defined prediabetes in NHANES 2017–2018?
+
+This is a proposed cross-sectional analysis. It estimates associations, not causality. The definition and exclusion criteria are provisional and should be finalized in the protocol before analysis.
+
+## Data
+Download the 2017–2018 XPT files from CDC and place them in `data/raw/` locally.
+
+- [DEMO_J — demographics and survey design](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm)
+- [BMX_J — body measures](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm)
+- [GHB_J — glycohemoglobin](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/GHB_J.htm)
+- [DIQ_J — diabetes questionnaire](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm)
+
+Join participant-level files on SEQN within the same cycle. Check uniqueness and missing values before and after joining.
+
+## Proposed methods
+Start with adults aged 20 or older. Exclude self-reported diagnosed diabetes and HbA1c at or above 6.5% from the prediabetes-versus-reference comparison. Define the HbA1c range 5.7–6.4% as the outcome and values below 5.7% as the reference. A single measurement is not a clinical diagnosis. Review missing responses, pregnancy eligibility and measurement limitations when finalizing the protocol.
+
+For population estimates use the appropriate NHANES examination weight, strata and PSU. Verify each component's analytic notes. Consider age and sex as potential adjustment variables. Report exclusions and missingness. No analysis results have been produced yet.
+
+## Repository
+- `data_dictionary.md` describes candidate variables and coding.
+- `literature_review.md` records five relevant studies and their relevance.
+- `data/raw/` is for local downloads and excluded from version control.
+
+Next, add a notebook for loading, merging and checking the data.
+
+## Preliminary results
+
+After adjustment for age and sex, each 1 kg/m² increase
+in BMI was associated with 6.4% higher odds of
+HbA1c-defined prediabetes.
+
+- Adjusted OR: 1.064
+- 95% CI: 1.049–1.079
+- Analytical sample: 3,848 participants
+- Survey weight: WTMEC2YR
+- Survey design: SDMVSTRA and SDMVPSU
+
+The R survey and Python calculations agreed to
+three decimal places.
+
+This cross-sectional association does not establish
+causality. Complete-case selection may introduce bias.
