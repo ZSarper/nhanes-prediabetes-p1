@@ -44,3 +44,19 @@ three decimal places.
 
 This cross-sectional association does not establish
 causality. Complete-case selection may introduce bias.
+
+## Reproduce the analysis
+
+Requirements
+- Python with pandas
+- R with the survey package
+
+Run from the project directory
+
+```bash
+python prepare_data.py
+```
+
+Then run `validate_survey.R` in R.
+
+The result is saved to `results/p1_adjusted_or.csv`.
