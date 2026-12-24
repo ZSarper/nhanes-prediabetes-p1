@@ -27,6 +27,18 @@ For population estimates use the appropriate NHANES examination weight, strata a
 
 Next, add a notebook for loading, merging and checking the data.
 
+## Participant Selection
+
+A total of 9,254 participants were initially included from
+NHANES 2017–2018. After applying the eligibility criteria
+and excluding participants with missing BMI or HbA1c
+measurements, the final analytical sample consisted of
+3,848 adults.
+
+The participant selection process is illustrated below.
+
+![Participant Selection Flowchart](results/cohort_flowchart.png)
+
 ## Preliminary results
 
 After adjustment for age and sex, each 1 kg/m² increase
