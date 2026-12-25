@@ -39,6 +39,24 @@ The participant selection process is illustrated below.
 
 ![Participant Selection Flowchart](results/cohort_flowchart.png)
 
+## Missing Data Assessment
+
+Among 4,517 adults without a self-reported diabetes diagnosis:
+
+- 322 participants (7.13%) had missing BMI measurements.
+- 466 participants (10.32%) had missing HbA1c measurements.
+- 265 participants (5.87%) had both measurements missing.
+
+A total of 523 participants (11.58%) were excluded due to
+missing BMI or HbA1c data, leaving 3,994 participants with
+complete measurements before applying the HbA1c exclusion criterion.
+
+A complete-case analysis was performed. Potential selection bias
+associated with missing data should be considered when
+interpreting the findings.
+
+[View the missing data summary](results/missing_data_summary.csv)
+
 ## Preliminary results
 
 After adjustment for age and sex, each 1 kg/m² increase
