@@ -105,3 +105,10 @@ Special response codes (7 = Refused, 9 = Don't know)
 were recoded as missing in DIQ010_clean.
 
 [View the NHANES codebook](results/nhanes_codebook.csv)
+
+## AI Usage Statement
+
+This project is part of my training in clinical data science and epidemiology.
+I used generative AI tools to help write and debug code, create visualizations,
+and draft documentation. I also used them to explore methodological questions,
+including how to define the study population and interpret missing data.
