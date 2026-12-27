@@ -1,0 +1,11 @@
+﻿Variable,Description,Variable Type,Data Type,Total,Non-missing,Missing,Missing (%),Unique Values,Min,Max
+SEQN,Unique participant identifier,Identifier,float64,9254,9254,0,0.0,9254,93703.0,102956.0
+RIDAGEYR,Age in years at screening,Discrete numerical,float64,9254,9254,0,0.0,81,5.397605346934028e-79,80.0
+RIAGENDR,Gender,Nominal categorical,float64,9254,9254,0,0.0,2,1.0,2.0
+WTMEC2YR,Two-year MEC examination sample weight,Survey weight,float64,9254,9254,0,0.0,7719,5.397605346934028e-79,419762.836487576
+SDMVSTRA,Masked variance pseudo-stratum,Survey stratum,float64,9254,9254,0,0.0,15,134.0,148.0
+SDMVPSU,Masked variance pseudo-PSU,Survey cluster,float64,9254,9254,0,0.0,2,1.0,2.0
+BMXBMI,Body mass index (kg/m²),Continuous numerical,float64,8704,8005,699,8.03,440,12.3,86.2
+LBXGH,Glycated hemoglobin (%),Continuous numerical,float64,6401,6045,356,5.56,94,3.8,16.2
+DIQ010,Self-reported diabetes diagnosis,Nominal categorical,float64,8897,8897,0,0.0,4,1.0,9.0
+DIQ010_clean,Diabetes response with codes 7 and 9 set to missing,Nominal categorical,float64,8897,8893,4,0.04,3,1.0,3.0

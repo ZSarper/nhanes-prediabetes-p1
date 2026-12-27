@@ -90,3 +90,17 @@ python prepare_data.py
 Then run `validate_survey.R` in R.
 
 The result is saved to `results/p1_adjusted_or.csv`.
+
+## NHANES Codebook
+
+The codebook summarizes 10 variables from the NHANES
+2017–2018 cycle, including their descriptions, statistical
+types, data types, missing values and observed ranges.
+
+Missing percentages are calculated separately for each
+source dataset before merging.
+
+Special response codes (7 = Refused, 9 = Don't know)
+were recoded as missing in DIQ010_clean.
+
+[View the NHANES codebook](results/nhanes_codebook.csv)
