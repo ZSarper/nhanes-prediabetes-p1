@@ -3,7 +3,7 @@
 ## Research question
 Among US adults aged 20 or older without self-reported diagnosed diabetes, how is BMI associated with HbA1c-defined prediabetes in NHANES 2017–2018?
 
-This is a proposed cross-sectional analysis. It estimates associations, not causality. The definition and exclusion criteria are provisional and should be finalized in the protocol before analysis.
+This cross-sectional analysis uses NHANES 2017–2018 data. [Read the full methods and limitations](METHODS.md).
 
 ## Data
 Download the 2017–2018 XPT files from CDC and place them in `data/raw/` locally.
@@ -15,17 +15,18 @@ Download the 2017–2018 XPT files from CDC and place them in `data/raw/` locall
 
 Join participant-level files on SEQN within the same cycle. Check uniqueness and missing values before and after joining.
 
-## Proposed methods
-Start with adults aged 20 or older. Exclude self-reported diagnosed diabetes and HbA1c at or above 6.5% from the prediabetes-versus-reference comparison. Define the HbA1c range 5.7–6.4% as the outcome and values below 5.7% as the reference. A single measurement is not a clinical diagnosis. Review missing responses, pregnancy eligibility and measurement limitations when finalizing the protocol.
+## Methods
 
-For population estimates use the appropriate NHANES examination weight, strata and PSU. Verify each component's analytic notes. Consider age and sex as potential adjustment variables. Report exclusions and missingness.
+We included adults aged 20 or older who answered “No” to the diabetes diagnosis question, had measured BMI and HbA1c, and had HbA1c below 6.5%. We compared participants with HbA1c of 5.7% to below 6.5% with those below 5.7%.
+
+We used survey-weighted logistic regression to estimate the prevalence odds ratio per 1 kg/m² higher BMI, adjusting for age and sex. The [methods note](METHODS.md) details the exclusions, survey design and confidence interval calculation.
 
 ## Repository
 - `data_dictionary.md` describes candidate variables and coding.
 - `literature_review.md` records five relevant studies and their relevance.
 - `data/raw/` is for local downloads and excluded from version control.
 
-Next, add a notebook for loading, merging and checking the data.
+- [METHODS.md](METHODS.md) documents the analysis implemented in Python and R.
 
 ## Participant Selection
 
